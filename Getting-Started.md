@@ -158,9 +158,9 @@ There are several important aspects to this PageObject.
     <p>By having the definitions in the page and by having those definitions strongly typed it makes it really easy to infer the impact of a change to one of the Aliases (a.k.a selectors).</p>
   </li>
   <li>
-    In the constructor a call to ```EnsureElementLoaded``` is made.
+    In the constructor a call to <code>EnsureElementLoaded</code> is made.
     <br/>
-    <p>This is an extremely important concept. This is what's called a *Guard Assertion*. A Guard Assertion in test automation is when you perform a UI action and during the execution of that action, if the action failed, the framework will trigger an event that will (optionally) fail the test quickly.</p>
+    <p>This is an extremely important concept. This is what's called a <i>Guard Assertion</i>. A Guard Assertion in test automation is when you perform a UI action and during the execution of that action, if the action failed, the framework will trigger an event that will (optionally) fail the test quickly.</p>
     <br/>
     <i>Consider a parallel in this manual test scenario:</i>
     <br/>
@@ -169,7 +169,7 @@ There are several important aspects to this PageObject.
     <p>It's the same with a test automation script. The constructors of the PageObjects give you a location to ensure all your assumptions about the state of the page are met. That allows anyone else who uses that page object to feel comfortable that when they perform an action on that object that it is in a state that the action can actually be performed.</p>
   </li>
   <li>
-    The only available action on the page (```Search()```) returns the next PageObject.
+    The only available action on the page (<code>Search()</code>) returns the next PageObject.
     <br/>
     <p>Not all actions bring you to new pages, but when they do, you should return the page that you are going to.  This gives you the ability to chain actions and create a fluent API that is easy to understand and build upon.</p>
   </li>
