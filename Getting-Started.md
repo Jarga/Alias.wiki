@@ -10,7 +10,7 @@ The other feature of Alias is that it abstracts the concept of the test automati
 
 Most actions in the Alias framework require one thing: A reference to an element on the screen. Or, as I call it... an element *Alias*.
 
-The [```Alias```](https://github.com/Jarga/Alias/blob/master/Aliases.Common/Shared/Types/Alias.cs) data type is a container to hold data about a page element.  The framework uses that data to construct ways of finding an element or elements on the page, and then you perform actions or assertions on the element(s) returned.
+The [```Alias```](https://github.com/Jarga/Alias/blob/master/Aliases.Common/Shared/Types/Alias.cs) data type is a container to hold data about a page element.  The framework uses that data to construct ways of finding an element or elements on the page and then you perform actions or assertions on the element(s) returned.
 
 That's the basics.
 
