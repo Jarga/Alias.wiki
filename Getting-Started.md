@@ -223,4 +223,4 @@ Basics:
 5. Shared page layout should be at the root Application directory or in a Layout directory in the root.
 6. Other shared code should go in a directory at the same level as the root Application and Tests directory
 
-It seems simple, but having rules around project structure up front will allow new automation engineers to develop faster and further reduce the learning curve.
+It seems simple, but having rules around project structure up front will allow new automation engineers to develop faster and help further reduce the learning curve for test automation.
