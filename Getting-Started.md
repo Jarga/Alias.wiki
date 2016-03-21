@@ -6,6 +6,14 @@ One of the most important aspects of a good UI test framework is the ability to 
 
 The other feature of Alias is that it abstracts the concept of the test automation driver. Many products (such as Selenium and CodedUI) have steep learning curves associated with them. Alias normalizes the concepts into very standard Object Oriented techniques and simplifies the concept of UI test automation. This provides a unique facade under which any UI automation driver can run, depending on which tools you or your company prefers, without changing the core interface.
 
+## What is an Alias?
+
+Most actions in the Alias framework require one thing. An reference to an element on the screen. Or as I call it... an element *Alias*.
+
+The [```Alias```](https://github.com/Jarga/Alias/blob/master/Aliases.Common/Shared/Types/Alias.cs) data type is a container to hold data about a page element.  The framework uses that data to construct ways of finding an element or elements on the page, and then you perform actions or assertions on the element(s) returned.
+
+That's the basics.
+
 ## Enough with the talk, show me code
 
 Let's start with the [```Aliases.Example```](https://github.com/Jarga/Alias/tree/master/Aliases.Example) project in the main repository.
@@ -179,7 +187,15 @@ Notice in the test itself that we do not reference any fields directly.  All int
 
 The tests should not need to know anything about the intricacies of interacting with the page, only that it can perform some action. This separation is what allows the tests to be readable and intuitive.
 
-#### E. Project Structure
+#### E. Line 4: Assert
+
+```c#
+Assert.NotNull(webSearch);
+```
+
+This line is not required in this particular test because the act of searching will verify that the search page appeared (Using the Guard Assertion pattern i mentioned earlier). However, every test should really have at least one assertion and on any non trivial tests you can potentially have many assertions (Such as asserting that page data matches expected values).
+
+#### F. Project Structure
 
 Notice the following folder structure from the example project:
 
