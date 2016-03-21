@@ -179,7 +179,7 @@ Notice in the test itself that we do not reference any fields directly.  All int
 
 The tests should not need to know anything about the intricacies of interacting with the page, only that it can perform some action. This separation is what allows the tests to be readable and intuitive.
 
-#### F. Project Structure
+#### E. Project Structure
 
 Notice the following folder structure from the example project:
 
