@@ -6,7 +6,7 @@ Because of this the a ```CustomTrait``` attribute is included in the ```Aliases.
 
 This trait allows for semi-colon (;) delimited traits to be added to tests via an attribute.
 
-## I don't want semi-colons, i like commas, seriously, i love commas.
+### I don't want semi-colons, i like commas, seriously, i love commas.
 
 If you don't like my version [just copy it](https://github.com/Jarga/Alias/tree/master/Aliases.TestExecutors.XUnit/TraitAttributes) and make your own.
 
