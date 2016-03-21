@@ -169,11 +169,15 @@ There are several important aspects to this PageObject.
 
 #### D. Line 3: Search
 
-##TODO
+The last action in the test is the following:
 
-#### E. Traits/Tags
+```c#
+.Search("Testing");
+```
 
-##TODO
+Notice in the test itself that we do not reference any fields directly.  All interaction with the page is through actions implemented in the page object. 
+
+The tests should not need to know anything about the intricacies of interacting with the page, only that it can perform some action. This separation is what allows the tests to be readable and intuitive.
 
 #### F. Project Structure
 
