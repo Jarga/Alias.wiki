@@ -1,6 +1,6 @@
 #XUnit Custom Traits
 
-The XUnit trait attribute isfantastic, it makes for an easy way to group and run (through the command line) tests. However unlike many unit tests, UI automation tests often require many tags, and having one line for each is kind of a pain.
+The XUnit trait attribute is fantastic, it makes for an easy way to group and run (through the command line) tests. However unlike many unit tests, UI automation tests often require many tags, and having one line for each is kind of a pain.
 
 Because of this the a ```CustomTrait``` attribute is included in the ```Aliases.Executors.XUnit``` package.
 
